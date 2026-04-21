@@ -1,5 +1,5 @@
 #!/bin/bash
-
+#for ubuntu end debian
 usrpath="$HOME"
 
 if ! command -v docker >/dev/null 2>&1; then
